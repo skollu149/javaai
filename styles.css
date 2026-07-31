@@ -1,0 +1,249 @@
+/* css layout project */
+/* I kept it simple and used flex, grid, and float here */
+
+body {
+  /* this keeps the whole page centered and easy to read */
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 20px auto;
+  max-width: 900px;
+  padding: 0 12px;
+  scroll-behavior: smooth;
+}
+
+header {
+  /* this is the top banner */
+  background-color: #02618d;
+  text-align: center;
+  padding: 15px;
+}
+
+h1 {
+  font-family: monospace;
+  font-size: 42px;
+}
+
+nav {
+  /* this is the navigation bar */
+  background-color: #2f0000;
+  padding: 10px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  font-family: monospace;
+  font-size: 18px;
+  margin: 15px;
+  text-decoration: none;
+}
+
+button {
+  /* this styles the buttons so they stand out */
+  background-color: #f2f2f2;
+  border: 2px solid #02618d;
+  color: #1a1a1a;
+  cursor: pointer;
+  font-family: monospace;
+  padding: 8px 12px;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+button:hover {
+  background-color: #dceffa;
+  transform: translateY(-1px);
+}
+
+#statusLine {
+  font-family: monospace;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+button:focus-visible,
+nav a:focus-visible {
+  outline: 3px solid #c9b2ff;
+  outline-offset: 3px;
+}
+
+/* this makes the main part and sidebar sit next to each other */
+
+.mainBox {
+  /* flex puts the main section and sidebar next to each other */
+  display: flex;
+  gap: 15px;
+  margin-top: 15px;
+}
+
+main {
+  flex: 3;
+}
+
+aside {
+  /* this is the sidebar box */
+  flex: 1;
+  background-color: #003049;
+  padding: 12px;
+}
+
+.sectionBox {
+  /* each section gets its own box */
+  background-color: #222;
+  border: 2px solid #02618d;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+h2 {
+  color: #4fc3f7;
+  font-family: monospace;
+}
+
+/* this is the grid section */
+
+.gridBox {
+  /* this box holds the grid example */
+  background-color: #222;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.gridArea {
+  /* grid makes the cards line up cleanly */
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.gridCard {
+  /* these are the smaller cards inside the grid */
+  background-color: #f2f2f2;
+  color: #1a1a1a;
+  padding: 12px;
+  border-left: 5px solid #02618d;
+}
+
+.gridCard h3 {
+  margin-top: 0;
+  font-family: monospace;
+  color: #02618d;
+}
+
+/* float picture example */
+
+.floatBox {
+  /* float lets the text wrap around the image */
+  background-color: #2f0000;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.floatPic {
+  float: left;
+  width: 230px;
+  margin-right: 15px;
+  margin-bottom: 8px;
+  border: 4px solid #02618d;
+  max-width: 100%;
+  height: auto;
+}
+
+.floatBox::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+
+.credit {
+  font-size: 12px;
+  color: #aaa;
+}
+
+.imageBox {
+  /* this keeps the responsive image in its own section */
+  background-color: #003049;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.jsBox {
+  /* this is the JavaScript demo section */
+  background-color: #222;
+  border: 2px solid #02618d;
+  padding: 15px;
+  margin-top: 15px;
+}
+
+.hidden {
+  /* JavaScript uses this to hide the sidebar */
+  display: none;
+}
+
+.accented header,
+.accented footer,
+.accented nav {
+  /* this changes the top and bottom colors when the button is clicked */
+  background-color: #4d2c91;
+}
+
+.accented .sectionBox,
+.accented aside,
+.accented .gridBox,
+.accented .floatBox,
+.accented .imageBox,
+.accented .jsBox {
+  /* this changes the borders in accent mode */
+  border-color: #4d2c91;
+}
+
+.accented h2,
+.accented .gridCard h3 {
+  /* this changes the heading color in accent mode */
+  color: #c9b2ff;
+}
+
+.accented #statusLine {
+  color: #f1e8ff;
+}
+
+.widePic {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border: 4px solid #02618d;
+}
+
+footer {
+  /* this is the bottom section of the page */
+  background-color: #02618d;
+  text-align: center;
+  padding: 10px;
+  margin-top: 15px;
+}
+
+footer a {
+  color: white;
+}
+
+@media (max-width: 700px) {
+  /* this makes the page work better on smaller screens */
+  .mainBox {
+    display: block;
+  }
+
+  nav a {
+    display: block;
+    margin: 8px 0;
+  }
+
+  .gridArea {
+    grid-template-columns: 1fr;
+  }
+
+  .floatPic {
+    float: none;
+    width: 100%;
+    margin-right: 0;
+  }
+}

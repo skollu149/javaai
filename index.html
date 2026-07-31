@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CSS Layout Project</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!--this is my css layout project -->
+
+  <header id="top">
+    <!-- this header is the top part of the page -->
+    <h1>My Coding Study Page</h1>
+    <button id="themeToggle" type="button">Toggle Accent</button>
+    <p id="statusLine">JavaScript demo is ready.</p>
+  </header>
+
+<!--navigation bar here -->
+
+  <nav>
+    <a href="#html">HTML</a>
+    <a href="#css">CSS</a>
+    <a href="#javascript">JavaScript</a>
+  </nav>
+
+<!--main page area, this uses flex layout -->
+
+  <div class="mainBox">
+
+<!--left side with most of the writing -->
+
+    <main>
+      <section id="html" class="sectionBox">
+        <h2>HTML</h2>
+        <p>HTML is the structure of a webpage. It puts the words, links, images, lists, etc. on the page.</p>
+      </section>
+
+      <section id="css" class="sectionBox">
+        <h2>CSS</h2>
+        <p>CSS changes how the page looks. It can change the colors, spacing, borders, and where things go.</p>
+      </section>
+
+      <section id="javascript" class="sectionBox">
+        <h2>JavaScript</h2>
+        <p>JavaScript makes the page more interactive. For example like buttons, games, popups, and forms.</p>
+      </section>
+    </main>
+
+<!--right side, this is the sidebar -->
+
+    <aside>
+      <!-- this sidebar stays next to the main content on bigger screens -->
+      <h2>Layout Notes</h2>
+      <p>This sidebar is next to the main content because of flexbox.</p>
+      <ul>
+        <li>Header</li>
+        <li>Navigation</li>
+        <li>Main section</li>
+        <li>Sidebar</li>
+        <li>Footer</li>
+      </ul>
+    </aside>
+
+  </div>
+
+<!--this part shows the grid layout -->
+
+  <div class="gridBox">
+    <!-- grid keeps the cards lined up in rows and columns -->
+    <h2>Grid Example</h2>
+    <p>This part uses grid so the boxes line up in rows and columns. When the screen gets smaller, the boxes will stack more naturally.</p>
+
+    <div class="gridArea">
+      <div class="gridCard">
+        <h3>Desktop</h3>
+        <p>On a bigger screen, the cards sit side by side.</p>
+      </div>
+      <div class="gridCard">
+        <h3>Tablet</h3>
+        <p>The layout still keeps things organized when the screen is smaller.</p>
+      </div>
+      <div class="gridCard">
+        <h3>Phone</h3>
+        <p>On a phone, the cards stack up so they fit better.</p>
+      </div>
+      <div class="gridCard">
+        <h3>Images</h3>
+        <p>The picture below also shrinks with the screen size.</p>
+      </div>
+    </div>
+  </div>
+
+<!-- this section is for the JavaScript demo -->
+
+  <div class="jsBox">
+    <!-- this part shows how JavaScript can change the page -->
+    <h2>JavaScript Demo</h2>
+    <p>Click the button to show how JavaScript can change the page without reloading it.</p>
+    <button id="toggleNotes" type="button">Hide Layout Notes</button>
+    <p id="jsMessage">JavaScript can change text, colors, and page behavior.</p>
+  </div>
+
+<!--this part shows float layout -->
+
+  <div class="floatBox">
+    <!-- float makes the image sit to the left with text wrapping around it -->
+    <h2>Float Example</h2>
+    <img class="floatPic" src="https://thumbs.dreamstime.com/b/image-shows-macbook-pro-laptop-its-side-displaying-vibrant-interface-various-app-ui-elements-code-snippets-against-421112463.jpg" alt="Laptop picture">
+    <p>This image is floated to the left. That means the text can wrap around it instead of staying under the image. I think this is a simple way to show CSS layout because you can see the picture move to the side.</p>
+    <p><a href="https://skollu149.github.io/applegadgetstore1993/">Click here if you're interested in buying apple products?</a></p>
+    <p class="credit">Image credit: Dreamstime</p>
+  </div>
+
+<!--this picture is just here to show responsive image sizing -->
+
+  <div class="imageBox">
+    <!-- this image should shrink when the screen is smaller -->
+    <h2>Responsive Image</h2>
+    <p>This image should stay inside the page and scale down if the screen gets smaller.</p>
+    <img class="widePic" src="https://thumbs.dreamstime.com/b/image-shows-macbook-pro-laptop-its-side-displaying-vibrant-interface-various-app-ui-elements-code-snippets-against-421112463.jpg" alt="Laptop picture">
+  </div>
+
+<!--bottom area -->
+
+  <footer>
+    <!-- the footer is the last part of the page -->
+    <p>CSS layout helps organize the page instead of everything being stacked in one boring line.</p>
+    <p><a href="#top">Back to top</a></p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
